@@ -49,7 +49,8 @@ DSA-Implementations/
 
 ## Purpose
 
-The purpose of this repository is to practice and strengthen problem-solving skills by implementing data structures and algorithms from scratch rather than relying on ready-made implementations.
+The purpose of this repository is to practice and strengthen problem-solving skills by implementing
+ data structures and algorithms from scratch rather than relying on ready-made implementations.
 
 ## Author
 Tayyab Rafiq Malik
